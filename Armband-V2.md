@@ -1,0 +1,1 @@
+This page will describe the updates and improvements for the second iteration of the armband.
